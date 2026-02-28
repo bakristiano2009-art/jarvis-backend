@@ -21,7 +21,7 @@ app.post("/chat", async (req, res) => {
       messages: [
         {
           role: "system",
-          content: "You are JARVIS, an advanced AI assistant inspired by Iron Man. Respond confidently and intelligently."
+          content: "You are JARVIS, an advanced AI assistant inspired by Iron Man."
         },
         ...messages
       ]
